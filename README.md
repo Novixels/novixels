@@ -1,4 +1,4 @@
-## erm
+## when everything's meant to be broken, i just want you to know who i am
 
 <!--
 **Novixels/novixels** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
